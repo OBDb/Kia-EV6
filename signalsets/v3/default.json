@@ -2,6 +2,8 @@
   "ecu": [
     { "hdr": "744", "type": "charger" },
     { "hdr": "7A0", "type": "bodyControl" },
+    { "hdr": "7E0", "type": "engine" },
+    { "hdr": "7E3", "type": "motor" },
     { "hdr": "7E4", "type": "battery" }
   ],
   "commands": [
@@ -150,6 +152,14 @@
     {"id": "EV6_WHEEL_ANGLE_ABS",    "path": "Tires",  "fmt": {"bix": 56, "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "degrees" }, "name": "Wheel turn angle, absolute"},
     {"id": "EV6_MDPS_MOTOR_CURRENT", "path": "Engine", "fmt": {"bix": 88, "len": 8,  "max": 127,    "min": -128,               "sign": true, "unit": "amps"    }, "name": "Motor-driven power steering current"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E006"}, "freq": 1,
+  "signals": [
+    {"id": "EV6_FUEL_RAIL_LOW_P", "path": "Fuel", "fmt": {"bix": 352, "len": 16, "blsb": true, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Fuel rail low pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E00E"}, "freq": 1,
+  "signals": [
+    {"id": "EV6_ENG_RUNNING_TIME_TOT", "path": "Engine", "fmt": {"bix": 80, "len": 16, "blsb": true, "max": 393210, "mul": 6, "unit": "minutes" }, "name": "Engine running time total"}
+  ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "01"}, "freq": 0.25,
   "signals": [
     {"id": "EV6_GEAR_D",            "path": "Transmission", "fmt": {"bix": 44,  "len": 1,  "max": 1,                                                "unit": "offon"             }, "name": "Gear position D"},
@@ -188,6 +198,11 @@
     {"id": "EV6_INVERTER_T",              "path": "Engine", "fmt": {"bix": 216, "len": 16, "blsb": true, "max": 327.67, "min": -327.68,            "div": 100,   "sign": true, "unit": "celsius"      }, "name": "Inverter temperature"},
     {"id": "EV6_HEAT_SINK_T",             "path": "Engine", "fmt": {"bix": 448, "len": 16, "blsb": true, "max": 327.67, "min": -327.68,            "div": 100,   "sign": true, "unit": "celsius"      }, "name": "Heat sink temperature"}
   ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E003"}, "freq": 5,
+  "signals": [
+    {"id": "EV6_HSG_T", "path": "Engine", "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "celsius" }, "name": "Hybrid starter generator temperature"},
+    {"id": "EV6_GCU_T", "path": "Engine", "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "celsius" }, "name": "Generator controller temperature"}
+  ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E009"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2026 },
   "signals": [
     {"id": "EV6_EWP_CURRENT_DC",               "path": "Battery", "fmt": {"bix": 56,  "len": 8, "max": 25.5,            "div": 10, "unit": "amps"  }, "name": "Electric water pump, current DC"},
@@ -198,6 +213,15 @@
     {"id": "EV6_EOP_COMMANDED_SPEED",          "path": "Battery", "fmt": {"bix": 152, "len": 8, "max": 5100, "mul": 20,            "unit": "rpm"   }, "name": "Electric oil pump, commanded speed"},
     {"id": "EV6_EOP_CURRENT_DC",               "path": "Battery", "fmt": {"bix": 176, "len": 8, "max": 255,                        "unit": "amps"  }, "name": "Electric oil pump, current DC"},
     {"id": "EV6_EOP_CURRENT_IQ",               "path": "Battery", "fmt": {"bix": 184, "len": 8, "max": 255,                        "unit": "amps"  }, "name": "Electric oil pump, current IQ"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E100"}, "freq": 1,
+  "signals": [
+    {"id": "EV6_LOW_V_DC_DC_CONV_V",       "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 65.53,              "div": 1000,              "unit": "volts"   }, "name": "Low voltage converter output voltage"},
+    {"id": "EV6_LOW_V_DC_DC_CONV",         "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 655,                "div": 100,               "unit": "amps"    }, "name": "Low voltage converter output current"},
+    {"id": "EV6_LOW_V_DC_DC_CONV_INPUT_V", "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 6553,               "div": 10,                "unit": "volts"   }, "name": "Low voltage converter input voltage"},
+    {"id": "EV6_AUX_BAT_CURRENT",          "path": "Battery", "fmt": {"bix": 112, "len": 16, "max": 328,   "min": -327, "div": 100,  "add": -327, "unit": "amps"    }, "name": "Aux battery current"},
+    {"id": "EV6_AUX_BAT_ST_CHG",           "path": "Battery", "fmt": {"bix": 128, "len": 8,  "max": 255,                                          "unit": "percent" }, "name": "Aux battery state of charge"},
+    {"id": "EV6_AUX_BAT_T",                "path": "Battery", "fmt": {"bix": 152, "len": 16, "max": 32727, "min": -40,  "div": 2,    "add": -40,  "unit": "celsius" }, "name": "Aux battery temperature"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "fcm1": true, "cmd": {"22": "0101"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [

@@ -9,13 +9,13 @@ test_cases:
   response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF 97 00 00 00 00 \n7CE
     22 41 E0 00 00 9A 00 00 \n7CE 23 00 00 00 00 AA AA AA "
 - expected_values:
-    EV6_ODO_MI: 16913
-  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF 97 00 00 00 00 \n7CE
-    22 42 11 00 00 9B 00 00 \n7CE 23 00 00 00 00 AA AA AA "
-- expected_values:
     EV6_ODO_MI: 5816
   response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF 99 00 00 00 00 \n7CE
     22 16 B8 00 00 9D 02 18 \n7CE 23 00 00 00 00 AA AA AA "
+- expected_values:
+    EV6_ODO_MI: 17957
+  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF 9A 00 00 00 00 \n7CE
+    22 46 25 00 00 9E 00 E0 \n7CE 23 00 00 00 00 AA AA AA "
 - expected_values:
     EV6_ODO_MI: 16863
   response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF A9 00 00 00 00 \n7CE
@@ -29,17 +29,21 @@ test_cases:
   response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF B0 00 00 00 00 \n7CE
     22 45 8E 00 00 B3 00 00 \n7CE 23 00 00 00 00 AA AA AA "
 - expected_values:
-    EV6_ODO_MI: 17535
-  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF B3 00 00 00 00 \n7CE
-    22 44 7F 00 00 B6 03 E8 \n7CE 23 00 00 00 00 AA AA AA "
-- expected_values:
-    EV6_ODO_MI: 17536
-  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF B3 00 00 00 00 \n7CE
-    22 44 80 00 00 B6 05 00 \n7CE 23 00 00 00 00 AA AA AA "
-- expected_values:
     EV6_ODO_MI: 5818
   response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF B4 00 00 00 00 \n7CE
     22 16 BA 00 00 B8 05 A0 \n7CE 23 00 00 00 00 AA AA AA "
+- expected_values:
+    EV6_ODO_MI: 17935
+  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF B4 00 00 00 00 \n7CE
+    22 46 0F 00 00 B8 01 94 \n7CE 23 00 00 00 00 AA AA AA "
+- expected_values:
+    EV6_ODO_MI: 17936
+  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF B4 00 00 00 00 \n7CE
+    22 46 10 00 00 B7 07 D0 \n7CE 23 00 00 00 00 AA AA AA "
+- expected_values:
+    EV6_ODO_MI: 17946
+  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF B4 00 00 00 00 \n7CE
+    22 46 1A 00 00 B8 02 F4 \n7CE 23 00 00 00 00 AA AA AA "
 - expected_values:
     EV6_ODO_MI: 17137
   response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF B5 00 00 00 00 \n7CE

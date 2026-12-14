@@ -61,16 +61,28 @@ test_cases:
     22 47 01 00 00 AC 47 01 \n7A8 23 00 00 AF 47 01 00 00 \n7A8 24 39 8D B0 8D B0
     8D B0 \n7A8 25 8D B0 AA AA AA AA AA "
 - expected_values:
-    EV6_TP_FL: 34.4
+    EV6_TP_FL: 34.2
     EV6_TP_FR: 34.8
     EV6_TP_RL: 34.6
     EV6_TP_RR: 35.2
-    EV6_TT_FL: 23
+    EV6_TT_FL: 22
+    EV6_TT_FR: 23
+    EV6_TT_RL: 21
+    EV6_TT_RR: 23
+  response: "22C00B\n7A8 10 24 62 C0 0B FF FF FF \n7A8 21 F8 AB 48 01 00 00 AE \n7A8
+    22 49 01 00 00 AD 47 01 \n7A8 23 00 00 B0 49 01 00 00 \n7A8 24 3A 8D B0 8D B0
+    8D B0 \n7A8 25 8D B0 AA AA AA AA AA "
+- expected_values:
+    EV6_TP_FL: 34.2
+    EV6_TP_FR: 35
+    EV6_TP_RL: 34.8
+    EV6_TP_RR: 35.4
+    EV6_TT_FL: 22
     EV6_TT_FR: 22
-    EV6_TT_RL: 22
+    EV6_TT_RL: 21
     EV6_TT_RR: 22
-  response: "22C00B\n7A8 10 24 62 C0 0B FF FF FF \n7A8 21 F8 AC 49 01 00 00 AE \n7A8
-    22 48 01 00 00 AD 48 01 \n7A8 23 00 00 B0 48 01 00 00 \n7A8 24 39 8D B0 8D B0
+  response: "22C00B\n7A8 10 24 62 C0 0B FF FF FF \n7A8 21 F8 AB 48 01 00 00 AF \n7A8
+    22 48 01 00 00 AE 47 01 \n7A8 23 00 00 B1 48 01 00 00 \n7A8 24 3A 8D B0 8D B0
     8D B0 \n7A8 25 8D B0 AA AA AA AA AA "
 - expected_values:
     EV6_TP_FL: 34.4
@@ -83,18 +95,6 @@ test_cases:
     EV6_TT_RR: 23
   response: "22C00B\n7A8 10 24 62 C0 0B FF FF FF \n7A8 21 F8 AC 49 01 00 00 B0 \n7A8
     22 49 01 00 00 AF 48 01 \n7A8 23 00 00 B1 49 01 00 00 \n7A8 24 39 8D B0 8D B0
-    8D B0 \n7A8 25 8D B0 AA AA AA AA AA "
-- expected_values:
-    EV6_TP_FL: 34.6
-    EV6_TP_FR: 35
-    EV6_TP_RL: 34.8
-    EV6_TP_RR: 35.2
-    EV6_TT_FL: 23
-    EV6_TT_FR: 23
-    EV6_TT_RL: 22
-    EV6_TT_RR: 22
-  response: "22C00B\n7A8 10 24 62 C0 0B FF FF FF \n7A8 21 F8 AD 49 01 00 00 AF \n7A8
-    22 49 01 00 00 AE 48 01 \n7A8 23 00 00 B0 48 01 00 00 \n7A8 24 39 8D B0 8D B0
     8D B0 \n7A8 25 8D B0 AA AA AA AA AA "
 - expected_values:
     EV6_TP_FL: 35.2

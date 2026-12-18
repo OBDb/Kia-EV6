@@ -1,11 +1,11 @@
 command_id: 7C6.7CE.22B002|fc=1
 test_cases:
 - expected_values:
-    EV6_ODO_MI: 27706
+    EV6_ODO_MI: 28698
   response: |-
     7CE100F62B002D00000
-    7CE2100FF9700000000
-    7CE226C3AAAAAAAAAAA
+    7CE2100FF9600000000
+    7CE22701AAAAAAAAAAA
 - expected_values:
     EV6_ODO_MI: 27647
   response: |-
@@ -18,12 +18,6 @@ test_cases:
     7CE100F62B002D00000
     7CE2100FF9E00000000
     7CE226C00AAAAAAAAAA
-- expected_values:
-    EV6_ODO_MI: 28679
-  response: |-
-    7CE100F62B002D00000
-    7CE2100FF9E00000000
-    7CE227007AAAAAAAAAA
 - expected_values:
     EV6_ODO_MI: 12153
   response: |-

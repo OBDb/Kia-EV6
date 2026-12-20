@@ -8,6 +8,14 @@ test_cases:
     7CE2100FFAD00000000
     7CE22B00FAAAAAAAAAA
 - expected_values:
+    EV6_ODO_MI: 30620
+  response: "7CE 10 0F 62 B0 02 D0 00 00 \n7CE 21 00 FF B6 00 00 00 00 \n7CE 22 77
+    9C AA AA AA AA AA "
+- expected_values:
+    EV6_ODO_MI: 30621
+  response: "7CE 10 0F 62 B0 02 D0 00 00 \n7CE 21 00 FF B6 00 00 00 00 \n7CE 22 77
+    9D AA AA AA AA AA "
+- expected_values:
     EV6_ODO_MI: 45071
   response: |-
     7CE100F62B002D00000

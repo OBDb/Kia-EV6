@@ -4,4 +4,9 @@ test_cases:
     EV6_LIGHTS_CODE: 15
   response: |-
     778100B62BC100F2C0C
+    7782110F0002000AAAA
+- expected_values:
+    EV6_LIGHTS_CODE: 15
+  response: |-
+    778100B62BC100F2C0C
     7782110F0200000AAAA

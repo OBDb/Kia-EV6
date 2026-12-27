@@ -11,17 +11,17 @@ test_cases:
     7CE2100FF9300000000
     7CE224B4DAAAAAAAAAA
 - expected_values:
+    EV6_ODO_MI: 21585
+  response: |-
+    7CE100F62B002D00000
+    7CE2100FF9800000000
+    7CE225451AAAAAAAAAA
+- expected_values:
     EV6_ODO_MI: 18471
   response: |-
     7CE100F62B002D00000
     7CE2100FF9F00000000
     7CE224827AAAAAAAAAA
-- expected_values:
-    EV6_ODO_MI: 21454
-  response: |-
-    7CE100F62B002D00000
-    7CE2100FF9F00000000
-    7CE2253CEAAAAAAAAAA
 - expected_values:
     EV6_ODO_MI: 18467
   response: |-

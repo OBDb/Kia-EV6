@@ -44,6 +44,10 @@ test_cases:
   response: "7CE 10 0F 62 B0 02 D0 00 00 \n7CE 21 00 FF B6 00 00 00 00 \n7CE 22 77
     9D AA AA AA AA AA "
 - expected_values:
+    EV6_ODO_MI: 30800
+  response: "7CE 10 0F 62 B0 02 D0 00 00 \n7CE 21 00 FF B6 00 00 00 00 \n7CE 22 78
+    50 AA AA AA AA AA "
+- expected_values:
     EV6_ODO_MI: 45071
   response: |-
     7CE100F62B002D00000

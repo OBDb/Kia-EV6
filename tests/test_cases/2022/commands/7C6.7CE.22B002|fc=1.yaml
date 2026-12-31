@@ -8,6 +8,13 @@ test_cases:
     7CE2100FF9E00000000
     7CE2278B4AAAAAAAAAA
 - expected_values:
+    EV6_ODO_MI: 30929
+  response: |-
+    22B002
+    7CE100F62B002D00000
+    7CE2100FFA200000000
+    7CE2278D1AAAAAAAAAA
+- expected_values:
     EV6_ODO_MI: 45071
   response: |-
     22B002
@@ -15,12 +22,12 @@ test_cases:
     7CE2100FFAD00000000
     7CE22B00FAAAAAAAAAA
 - expected_values:
-    EV6_ODO_MI: 30902
+    EV6_ODO_MI: 30929
   response: |-
     22B002
     7CE100F62B002D00000
-    7CE2100FFB700000000
-    7CE2278B6AAAAAAAAAA
+    7CE2100FFB800000000
+    7CE2278D1AAAAAAAAAA
 - expected_values:
     EV6_ODO_MI: 30790
   response: |-
@@ -58,6 +65,12 @@ test_cases:
     7CE100F62B002D00000
     7CE2100FF9F00000000
     7CE22B090AAAAAAAAAA
+- expected_values:
+    EV6_ODO_MI: 30929
+  response: |-
+    7CE100F62B002D00000
+    7CE2100FFA000000000
+    7CE2278D1AAAAAAAAAA
 - expected_values:
     EV6_ODO_MI: 44543
   response: |-
